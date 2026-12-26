@@ -240,28 +240,30 @@
         <article class="project-card dukaan-card">
           <div class="project-visual" aria-label="Architecture diagram for Dukaan AI">
             <div class="architecture dukaan-architecture">
-              <div class="arch-node"><span class="node-icon">D</span><b>Dukaan</b><small>Storefront</small></div>
+              <div class="arch-node"><span class="node-icon">TXT</span><b>Shop owner</b><small>English / Telugu</small></div>
               <div class="arch-arrow">→</div>
-              <div class="arch-node"><span class="node-icon">API</span><b>Integration</b><small>Commerce data</small></div>
+              <div class="arch-node"><span class="node-icon">AI</span><b>Groq parser</b><small>Route commands</small></div>
               <div class="arch-arrow">→</div>
-              <div class="arch-node"><span class="node-icon">RAG</span><b>Knowledge</b><small>AI retrieval</small></div>
+              <div class="arch-node"><span class="node-icon">API</span><b>FastAPI</b><small>Review & save</small></div>
               <div class="arch-arrow">→</div>
-              <div class="arch-node active"><span class="node-icon">AI</span><b>Dukaan AI</b><small>Assistant</small></div>
+              <div class="arch-node active"><span class="node-icon">DB</span><b>PostgreSQL</b><small>Shop records</small></div>
             </div>
             <div class="retrieval-line">
-              <span>Customer query</span><div><i></i><i></i><i></i><i></i><i></i></div><span>Contextual answer</span>
+              <span>Natural-language command</span><div><i></i><i></i><i></i><i></i><i></i></div><span>Confirmed record</span>
             </div>
           </div>
           <div class="project-details">
-            <div class="project-tags"><span>AI Assistant</span><span>RAG</span><span>E-commerce</span><span>LLM</span></div>
+            <div class="project-tags"><span>React</span><span>FastAPI</span><span>Groq</span><span>PostgreSQL</span></div>
             <p class="project-name">Dukaan AI</p>
-            <h3>AI-assisted shopping and storefront intelligence.</h3>
-            <p>Designed a conversational commerce experience that connects store information with natural-language AI to help customers discover products and get accurate answers.</p>
+            <h3>Voice-first bookkeeping for small Indian shops.</h3>
+            <p>Built a shop operations dashboard where owners describe work in English, Telugu, or mixed Telugu-English. AI routes commands into reviewable forms instead of saving them immediately.</p>
             <ul>
-              <li>Structured storefront and catalog data for AI-ready retrieval.</li>
-              <li>Built context-aware conversational flows across product and store questions.</li>
-              <li>Combined retrieval, prompt grounding, and e-commerce integration for useful responses.</li>
+              <li>Records sales, stock receipts, expenses, supplier purchases and payments, and inventory thresholds.</li>
+              <li>Manages customer Khata credit and repayments, missing-detail prompts, due credits, and confirmation before saving.</li>
+              <li>Answers read-only questions about sales, inventory, expenses, suppliers, and customer balances.</li>
+              <li>Uses a React frontend, FastAPI backend, PostgreSQL storage, and Docker Compose, with Groq AI parsing as an optional service.</li>
             </ul>
+            <a class="project-link" href="https://github.com/revanthsai-00/dukaan-ai" target="_blank" rel="noreferrer">View source <span aria-hidden="true">↗</span></a>
           </div>
         </article>
       </div>
